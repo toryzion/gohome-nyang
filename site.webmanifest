@@ -1,0 +1,15 @@
+{
+  "name": "퇴근하냥",
+  "short_name": "퇴근하냥",
+  "description": "퇴근까지 남은 시간을 냥이가 대신 세어준다냥",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#3182F6",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
